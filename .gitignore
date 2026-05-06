@@ -1,0 +1,46 @@
+# Anchor / Solana
+target/
+.anchor/
+test-ledger/
+*.log
+
+# Node / pnpm
+node_modules/
+pnpm-debug.log*
+.pnpm-store/
+
+# Next.js
+app/.next/
+app/out/
+app/build/
+
+# Env files
+.env
+.env.local
+.env*.local
+!.env.example
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Wallets
+*-keypair.json
+!target/deploy/trace_race-keypair.json
+keypair.json
+
+# Build artifacts
+dist/
+build/
+
+# Logs
+logs/
+*.log
